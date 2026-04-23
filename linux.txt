@@ -2,4 +2,8 @@ this file has information of linux
 we use aws amzone web service ec2 to run or use linux
 commands:
 sudo apt-get update
+sudo apt-get install nginx
+sudo systemctrl status nginx
+sudo cp index.html /var/www/html
+git clone (repositry link)
 
