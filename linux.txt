@@ -1,0 +1,5 @@
+this file has information of linux
+we use aws amzone web service ec2 to run or use linux
+commands:
+sudo apt-get update
+
